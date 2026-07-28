@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+scan_results.csv
+ricoh_district.csv
+ricoh_hdf_full.csv
+ricoh_gr3_hdf_serviceable_pins.csv
+.DS_Store
